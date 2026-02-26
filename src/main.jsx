@@ -1,10 +1,10 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
-import './index.css'
-import Lab3 from './Lab3.jsx'   // import your Lab3 component
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./index.css";
+import Lab4 from "./Lab4.jsx";
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <Lab3 />
+    <Lab4 />
   </React.StrictMode>
-)
+);
